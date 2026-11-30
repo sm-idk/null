@@ -46,6 +46,8 @@
 
     bootvine.url = "git+https://codeberg.org/wvhulle/bootvine";
 
+    ncro.url = "github:manic-systems/ncro";
+
     apple-silicon.url = "github:nix-community/nixos-apple-silicon";
 
     steam-asahi = {
