@@ -4,6 +4,7 @@
     ../common
 
     ./nvidia.nix
+    ./ncro.nix
     ./hardware-acceleration.nix
     ./hardware-configuration.nix
   ];
