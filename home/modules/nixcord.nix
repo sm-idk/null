@@ -5,12 +5,29 @@
   programs.nixcord = {
     enable = true;
 
+    # Use nixcord's pinned package set: Sunbird needs rustc >= 1.97, while the
+    # host nixpkgs (26.05) only provides 1.95.
+    useGlobalPkgs = false;
+
     # Use Equibop (native ARM64 Discord client)
     equibop.enable = true;
     equibop.package = pkgs.unstable.equibop;
 
     # Disable official Discord (not available on aarch64)
     discord.enable = false;
+
+    # Install Phoenix alongside Equibop. Phoenix is Discord's native client
+    # (x86_64 and ARM64 Linux, Apple silicon macOS) and does not load
+    # Equicord/Vencord plugins. Its plugins come from the Sunbird runtime
+    # instead; browse them in User Settings -> Sunbird Settings -> Plugin
+    # Catalog after launching Phoenix.
+    discord.phoenix = {
+      enable = true;
+      sunbird.enable = true;
+
+      # Bundle Sunbird plugins declaratively if desired:
+      # sunbird.plugins.my-plugin = ./my-plugin.js;
+    };
 
     config = {
       frameless = false;
@@ -107,7 +124,6 @@
         };
         webKeybinds.enable = true;
         webScreenShareFixes.enable = true;
-        youtubeAdblock.enable = true;
       };
     };
   };
