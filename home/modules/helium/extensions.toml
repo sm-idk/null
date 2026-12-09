@@ -27,3 +27,8 @@ source = "chrome-store"
 id = "edibdbjcniadpccecjdfdjjppcpchdlm"
 name = "I still don't care about cookies"
 source = "chrome-store"
+
+[[extensions]]
+id = "pbgoonibllaljhcpadklliddccmhdehh"
+name = "Keyguard"
+source = "chrome-store"
