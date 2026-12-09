@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 {
   imports = [
     ../common
@@ -28,6 +28,8 @@
 
   environment.systemPackages = with pkgs.unstable; [
     gnome-boxes
+  ] ++ [
+    inputs.deadlock-mod-manager.packages.${pkgs.stdenv.hostPlatform.system}.nightly
   ];
 
   boot.kernelPackages = pkgs.linuxPackages_cachyos-bore;

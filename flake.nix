@@ -48,6 +48,8 @@
 
     ncro.url = "github:manic-systems/ncro";
 
+    deadlock-mod-manager.url = "github:deadlock-mod-manager/deadlock-mod-manager/a8efb55b9ccbe63e280c10bce0cff47241ae53aa";
+
     apple-silicon.url = "github:nix-community/nixos-apple-silicon";
 
     steam-asahi = {

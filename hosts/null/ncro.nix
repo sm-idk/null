@@ -19,6 +19,14 @@
         priority = 10;
         public_key = "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=";
       }
+      # Deadlock Mod Manager nightly (github:deadlock-mod-manager/deadlock-mod-manager#nightly)
+      # CI pushes the full closure here; priority only breaks latency ties,
+      # these paths exist nowhere else so the race always resolves to it.
+      {
+        url = "https://deadlock-mod-manager.cachix.org";
+        priority = 15;
+        public_key = "deadlock-mod-manager.cachix.org-1:wUjtzL6yN2i9zTq1YrXHBr0mx3LP7tBGsosk3N+/A/M=";
+      }
       {
         url = "https://nyx-cache.chaotic.cx/";
         priority = 20;
