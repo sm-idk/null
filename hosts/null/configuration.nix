@@ -21,9 +21,9 @@
   # NT sync primitives for Proton (PROTON_USE_NTSYNC=1)
   boot.kernelModules = [ "ntsync" ];
 
-  services.scx = {
+  services.scx-loader = {
     enable = true;
-    scheduler = "scx_lavd";
+    config.default_sched = "scx_lavd";
   };
 
   environment.systemPackages = with pkgs.unstable; [

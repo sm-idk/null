@@ -50,6 +50,7 @@
       #   '';
       zed.enable = false;
       nixcord.enable = false;
+      noctalia.enable = false;
     };
   };
 }

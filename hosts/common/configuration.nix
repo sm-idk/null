@@ -22,7 +22,6 @@
     loader.systemd-boot.enable = true;
     loader.efi.canTouchEfiVariables = true;
     consoleLogLevel = 0;
-    initrd.verbose = false;
   };
 
   services.desktopManager.gnome.enable = true;
