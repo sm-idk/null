@@ -5,7 +5,6 @@
     inputs.home-manager.nixosModules.home-manager
     inputs.niri.nixosModules.niri
     inputs.stylix.nixosModules.stylix
-    inputs.bootvine.nixosModules.default
   ];
 
   home-manager = {

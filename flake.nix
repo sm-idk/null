@@ -44,8 +44,6 @@
 
     sonora.url = "github:sonorahq/sonora";
 
-    bootvine.url = "git+https://codeberg.org/wvhulle/bootvine";
-
     ncro.url = "github:manic-systems/ncro";
 
     deadlock-mod-manager.url = "github:deadlock-mod-manager/deadlock-mod-manager/a8efb55b9ccbe63e280c10bce0cff47241ae53aa";

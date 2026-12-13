@@ -63,11 +63,6 @@
         public_key = "eupkgs.cachix.org-1:V9Y0HdASNNSU9U6EkXhR1j85bZGRtNgW7wSyTiQrwGU=";
       }
       {
-        url = "https://wvhulle.cachix.org";
-        priority = 90;
-        public_key = "wvhulle.cachix.org-1:heXx8DZMiRsKUx6l1TxNoF+Nmtmz66QEdsonQzc1ir0=";
-      }
-      {
         url = "https://sonora.cachix.org";
         priority = 100;
         public_key = "sonora.cachix.org-1:qbPeDsvZPbwUWHpQS5Oe0bjz5oHAVscHem+MCzwrc9Q=";
